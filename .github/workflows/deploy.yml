@@ -37,8 +37,8 @@ jobs:
       - name: Install dependencies
         run: npm install
       - name: Build
-        # GitHub 저장소 이름을 자동으로 base 경로에 반영합니다.
-        # 직접 고정하려면 예: npm run build -- --base=/내저장소/
+        # GitHub 저장소 이름(예: Milka-hompage)을 자동으로 base 경로에 반영합니다.
+        # 특정 경로로 고정하려면 예: npm run build -- --base=/Milka-hompage/
         run: npm run build -- --base="/${{ github.event.repository.name }}/"
       - name: Setup Pages
         uses: actions/configure-pages@v5
