@@ -1,0 +1,6 @@
+{
+  "name": "Milka Chocolate Official Renewal",
+  "description": "100% 알프스 밀크 초콜릿 밀카(Milka)의 감각적 브랜딩과 인터랙티브 경험을 강화한 웹사이트 리뉴얼 프로젝트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

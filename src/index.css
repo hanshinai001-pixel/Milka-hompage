@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-heading: 'Outfit', sans-serif;
+    --font-editorial: 'Playfair Display', serif;
+    --milka-lilac: #73589B;
+    --milka-lilac-deep: #5B4282;
+    --milka-aubergine: #3F295B;
+  }
+
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #73589B;
+    color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+/* Custom subtle scrollbar themed in Milka Lilac */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #5E4585;
+}
+::-webkit-scrollbar-thumb {
+  background: #A993CB;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #DFB25A;
+}
